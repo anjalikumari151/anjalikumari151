@@ -1,11 +1,12 @@
 <p align="center">
   <a href="https://github.com/anjalikumari151">
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&fontSize=54&height=90&width=634&text=Hello!%20I'm%20Anjali" alt="Hello! I&#39;m Anjali" />
-  </a>
-  <h3 align="center">B.Tech Student | Aspiring Software Developer | Java & Web Developer</h3>
+     <h3 align="center">B.Tech Student | Aspiring Software Developer | Java & Web Developer</h3>
 
 </p>
 
+  </a>
+ 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=460&height=44&lines=code%20%2C%20%20coffee%20%2C%20create%20%20%3E%203" alt="Typing headlines" />
 </p>
