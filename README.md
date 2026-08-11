@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://github.com/anjalikumari151">
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&fontSize=54&height=90&width=634&text=Hello!%20I'm%20Anjali" alt="Hello! I&#39;m Anjali" />
-     <h3 align="center">B.Tech Student | Aspiring Software Developer | Java & Web Developer</h3>
+     <!-- <h3 align="center">B.Tech Student | Aspiring Software Developer | Java & Web Developer</h3> -->
 
 </p>
 
